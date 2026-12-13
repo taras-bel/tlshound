@@ -7,6 +7,5 @@
 verify.ps1
 result.txt
 targets.txt
-heartbleed_cert.der
 check_tail.ps1
 update_registry.ps1
